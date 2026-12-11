@@ -63,6 +63,7 @@
         <button type="button" role="tab" data-tab="lessons" aria-selected="true"><span>Lessons</span> <span class="tab-count" id="t-mark-count" hidden data-no-translate></span></button>
         <button type="button" role="tab" data-tab="homework" aria-selected="false"><span>Homework</span> <span class="tab-count" id="t-review-count" hidden data-no-translate></span></button>
         <button type="button" role="tab" data-tab="messages" aria-selected="false"><span>Messages</span> <span class="tab-count" id="t-unread-count" hidden data-no-translate></span></button>
+        <button type="button" role="tab" data-tab="code" aria-selected="false">Code</button>
         <button type="button" role="tab" data-tab="attendance" aria-selected="false">Attendance</button>
         <button type="button" role="tab" data-tab="students" aria-selected="false">My students</button>
       </nav>
@@ -144,6 +145,11 @@
         </div>
       </div>
 
+      <!-- ===== Code tab: online code runner (js/code-runner.js) ===== -->
+      <div class="admin-panel" data-panel="code" hidden>
+        <section class="card my-lessons"><h2>Code</h2><div id="code-runner"></div></section>
+      </div>
+
       <!-- Attendance -->
       <div class="admin-panel" data-panel="attendance" hidden>
         <div class="panel-bar">
@@ -171,6 +177,7 @@
   <script src="js/supabase.js"></script>
   <script src="js/main.js"></script>
   <script src="js/portal-messages.js"></script>
+  <script src="js/code-runner.js"></script>
   <script src="js/teacher.js"></script>
 </body>
 </html>

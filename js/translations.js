@@ -520,5 +520,28 @@ window.HOPE_MY = {
   "This photo is too small. Please choose a bigger one.": "ဤဓာတ်ပုံ သေးလွန်းပါသည်။ ပိုကြီးသော ဓာတ်ပုံ ရွေးပါ။",
   "Could not save the photo.": "ဓာတ်ပုံကို မသိမ်းနိုင်ပါ။",
   "You already have a photo. Please ask Hope Education to change it.": "ဓာတ်ပုံ ရှိပြီးသား ဖြစ်ပါသည်။ ပြောင်းလိုပါက Hope Education ကို ဆက်သွယ်ပါ။",
-  "The photo could not be found. Please choose it again.": "ဓာတ်ပုံကို ရှာမတွေ့ပါ။ ထပ်မံ ရွေးပါ။"
+  "The photo could not be found. Please choose it again.": "ဓာတ်ပုံကို ရှာမတွေ့ပါ။ ထပ်မံ ရွေးပါ။",
+
+  /* ---------- Code runner ---------- */
+  "Code": "ကုဒ်",
+  "Language": "ဘာသာစကား",
+  "Run": "Run ရန်",
+  "Start again": "အစမှ ပြန်စရန်",
+  "Copy code": "ကုဒ် ကူးရန်",
+  "Copied": "ကူးပြီး",
+  "Input (what the program reads)": "Input (ပရိုဂရမ်က ဖတ်မည့်အရာ)",
+  "Output": "Output (ရလဒ်)",
+  "Console": "Console",
+  "Web page preview": "ဝဘ်စာမျက်နှာ အစမ်းကြည့်ရန်",
+  "(no output)": "(ရလဒ် မရှိပါ)",
+  "Running…": "Run နေသည်…",
+  "Finished": "ပြီးဆုံးပါပြီ",
+  "Stopped": "ရပ်သွားသည်",
+  "Exit code": "Exit code",
+  "Web pages run in your browser. Other languages are sent to wandbox.org, a free public service, to run — don't put passwords or private information in your code.": "ဝဘ်စာမျက်နှာများကို သင့် browser တွင် run ပါသည်။ အခြား ဘာသာစကားများကို အခမဲ့ အများသုံး ဝန်ဆောင်မှု wandbox.org သို့ ပို့၍ run ပါသည် — ကုဒ်ထဲတွင် စကားဝှက် သို့မဟုတ် ကိုယ်ရေး အချက်အလက် မထည့်ပါနှင့်။",
+  "The program took longer than 30 seconds and was stopped. Check for a loop that never ends, or a program waiting for input.": "ပရိုဂရမ်သည် စက္ကန့် ၃၀ ထက် ကြာသဖြင့် ရပ်လိုက်ပါသည်။ မဆုံးသော loop သို့မဟုတ် input စောင့်နေသော ပရိုဂရမ် ရှိမရှိ စစ်ပါ။",
+  "This language is not available right now.": "ဤဘာသာစကားကို ယခု အသုံးမပြုနိုင်ပါ။",
+  "Could not reach the code service. Check your internet connection and try again.": "ကုဒ် ဝန်ဆောင်မှုကို ဆက်သွယ်၍ မရပါ။ အင်တာနက် ချိတ်ဆက်မှုကို စစ်ပြီး ထပ်ကြိုးစားပါ။",
+  "Replace your code with the example? Your current code for this language will be lost.": "သင့်ကုဒ်ကို နမူနာဖြင့် အစားထိုးမလား။ ဤဘာသာစကားအတွက် လက်ရှိ ကုဒ် ပျောက်သွားပါမည်။",
+  "The code service is busy. Wait a few seconds and press Run again.": "ကုဒ် ဝန်ဆောင်မှု အလုပ်များနေပါသည်။ စက္ကန့်အနည်းငယ် စောင့်ပြီး Run ကို ထပ်နှိပ်ပါ။"
 };

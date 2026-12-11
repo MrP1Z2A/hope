@@ -157,6 +157,7 @@
     if (name === "lessons") { loadLessons(); loadRequests(); }
     else if (name === "homework") loadHomework();
     else if (name === "messages") messages.load();
+    else if (name === "code") openCode();
     else if (name === "attendance") loadAttendance();
     else loadStudents();
     loadCounts();
@@ -650,6 +651,13 @@
       return;
     }
     box.replaceChildren.apply(box, students.map(studentCard));
+  }
+
+  /* ---------- Code: online code runner (js/code-runner.js), built the first time it is opened ---------- */
+  var codeRunner = null;
+  function openCode() {
+    if (!codeRunner) codeRunner = window.hopeCodeRunner(document.getElementById("code-runner"), { t: t });
+    else codeRunner.refresh();
   }
 
   /* ---------- Start ---------- */

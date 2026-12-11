@@ -138,6 +138,7 @@
     else if (name === "messages") messages.load();
     else if (name === "attendance") loadMonth();
     else if (name === "card") loadCard();
+    else if (name === "code") openCode();
   }
   document.querySelectorAll(".admin-tabs [data-tab]").forEach(function (b) {
     b.addEventListener("click", function () { switchTab(b.dataset.tab); });
@@ -835,6 +836,13 @@
     input.style.height = "auto";
     input.style.height = Math.min(input.scrollHeight, 140) + "px";
   });
+
+  /* ---------- Code: online code runner (js/code-runner.js), built the first time it is opened ---------- */
+  var codeRunner = null;
+  function openCode() {
+    if (!codeRunner) codeRunner = window.hopeCodeRunner(document.getElementById("code-runner"), { t: t });
+    else codeRunner.refresh();
+  }
 
   /* ---------- Start ---------- */
   messages = window.hopeMessages({
